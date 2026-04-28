@@ -34,6 +34,11 @@ help with the setup:
 > Set up Symphony for my repository based on
 > https://github.com/openai/symphony/blob/main/elixir/README.md
 
+### Option 3. Explore the TypeScript scaffold
+
+Check out [typescript/README.md](typescript/README.md) for the baseline TypeScript project. It
+contains the initial workflow/config/workspace primitives needed to grow a second implementation.
+
 ---
 
 ## License
