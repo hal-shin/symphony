@@ -34,6 +34,17 @@ help with the setup:
 > Set up Symphony for my repository based on
 > https://github.com/openai/symphony/blob/main/elixir/README.md
 
+## React Todo Board
+
+This repository also includes a small Vite/React Kanban todo board scaffold at the root.
+
+```sh
+pnpm install
+pnpm run dev
+```
+
+Use `pnpm run build` to create a production build.
+
 ---
 
 ## License
